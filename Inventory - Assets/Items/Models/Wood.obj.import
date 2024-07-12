@@ -1,0 +1,22 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://c2r7rahr0a8em"
+path="res://.godot/imported/Wood.obj-ef3aff56918cca20c890c306302f46ac.mesh"
+
+[deps]
+
+files=["res://.godot/imported/Wood.obj-ef3aff56918cca20c890c306302f46ac.mesh"]
+
+source_file="res://Inventory - Assets/Items/Models/Wood.obj"
+dest_files=["res://.godot/imported/Wood.obj-ef3aff56918cca20c890c306302f46ac.mesh", "res://.godot/imported/Wood.obj-ef3aff56918cca20c890c306302f46ac.mesh"]
+
+[params]
+
+generate_tangents=true
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+optimize_mesh=true
+force_disable_mesh_compression=false

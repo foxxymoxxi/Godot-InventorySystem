@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="Item" load_steps=3 format=3 uid="uid://cuvx0h0wcu402"]
+
+[ext_resource type="Texture2D" uid="uid://d2twxtxeqy64" path="res://Inventory - Assets/Items/Icons/Iron.png" id="1_7gnco"]
+[ext_resource type="Script" path="res://item.gd" id="1_ycb5j"]
+
+[resource]
+script = ExtResource("1_ycb5j")
+display_name = "Iron"
+icon = ExtResource("1_7gnco")
+max_stack_size = 12
